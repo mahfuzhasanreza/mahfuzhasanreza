@@ -21,7 +21,6 @@ CSE graduate from United International University (Summa Cum Laude). Former Soft
 | Project | What it is | Stack |
 |---|---|---|
 | **[CrackIt](https://github.com/mahfuzhasanreza/CrackIt)** | Interview-prep tracker for applications, interviews and outcomes. I use it for my own job search. | Next.js, TypeScript, PostgreSQL, Prisma |
-| **Jogar** *(client work, private code)* | Full-stack e-commerce platform built for Aurora Holdings Limited (Jan–Nov 2026): storefront, admin panel and API. | Next.js, Node.js, MongoDB |
 | **[NetRecon](https://github.com/mahfuzhasanreza/netrecon)** | Automated recon and network-scanning toolkit on top of Nmap, with CLI and web interfaces plus reporting. | Node.js, Nmap |
 | **[SomniSense](https://github.com/mahfuzhasanreza/somnisense-sleep-health)** | Predicts sleep-disorder risk and sleep quality with ML and explains results with SHAP, served through a web app. | Python, ML, Web |
 | **[KAWAN](https://github.com/mahfuzhasanreza/kawan-client)** | UIU System Analysis & Design Lab project: 1st Runner-Up and Best Poster Award. | JavaScript |
